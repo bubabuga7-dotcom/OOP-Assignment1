@@ -1,34 +1,16 @@
 public class Exam {
-
-    // attributes
     private String title;
-    private int duration;
-    private int passingScore;
+    private int minutes;
 
-    // empty constructor
-    public Exam() {
-        title = "No title";
-        duration = 0;
-        passingScore = 0;
-    }
-
-    // constructor with parameters
-    public Exam(String title, int duration, int passingScore) {
+    public Exam(String title, int minutes) {
         this.title = title;
-        this.duration = duration;
-        this.passingScore = passingScore;
-    }
-
-    // methods
-    public boolean hasPassed(Candidate candidate) {
-        return candidate.getScore() >= passingScore;
+        this.minutes = minutes;
     }
 
     public void printInfo() {
-        System.out.println("Exam: " + title + " | " + duration + " min | pass from " + passingScore + " points");
+        System.out.println("Exam: " + title + " - " + minutes + " minutes");
     }
 
-    // getters and setters
     public String getTitle() {
         return title;
     }
@@ -37,19 +19,11 @@ public class Exam {
         this.title = title;
     }
 
-    public int getDuration() {
-        return duration;
+    public int getMinutes() {
+        return minutes;
     }
 
-    public void setDuration(int duration) {
-        this.duration = duration;
-    }
-
-    public int getPassingScore() {
-        return passingScore;
-    }
-
-    public void setPassingScore(int passingScore) {
-        this.passingScore = passingScore;
+    public void setMinutes(int minutes) {
+        this.minutes = minutes;
     }
 }
